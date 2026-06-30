@@ -1,0 +1,8 @@
+services:
+  ahm-backend:
+    build:
+      context: ./backend
+    container_name: ahm-backend
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
